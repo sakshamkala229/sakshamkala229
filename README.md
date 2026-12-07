@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Saksham Kala - Cloud and DevOps Engineer">
+  <img src="banner.svg" width="100%" alt="Saksham Kala - Cloud and DevOps Engineer">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="https://github.com/wwwsakshamkala222-cmyk/Portfolio"><img src="https://img.shields.io/badge/Portfolio-3B3F6D?style=for-the-badge&logo=githubpages&logoColor=FDF1EA" alt="Portfolio"></a>
 </p>
 
-<img src="assets/h-about.svg" width="100%" alt="About">
+<img src="h-about.svg" width="100%" alt="About">
 
 ```text
 > whoami
@@ -22,7 +22,7 @@
   open to cloud / devops roles (2027) · studying for aws saa-c03
 ```
 
-<img src="assets/h-projects.svg" width="100%" alt="Projects">
+<img src="h-projects.svg" width="100%" alt="Projects">
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -33,7 +33,7 @@
 | **[Cloud Translator](https://github.com/wwwsakshamkala222-cmyk/Translate)** | Serverless translation app. No servers, pay per request. | `Lambda` `API Gateway` `S3` |
 | **Cloud Resume Challenge** | Resume site on AWS, built the cloud way. | `AWS` |
 
-<img src="assets/h-toolbox.svg" width="100%" alt="Toolbox">
+<img src="h-toolbox.svg" width="100%" alt="Toolbox">
 
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-272243?style=for-the-badge&logo=amazonwebservices&logoColor=FDF1EA" alt="AWS">
@@ -52,12 +52,12 @@
   <img src="https://img.shields.io/badge/AI_pair_programmers-Claude_Code_·_GPT_·_Gemini-FDF1EA?style=for-the-badge&labelColor=272243" alt="AI tools: Claude Code, GPT, Gemini">
 </p>
 
-<img src="assets/h-certs.svg" width="100%" alt="Certifications">
+<img src="h-certs.svg" width="100%" alt="Certifications">
 
 - **AWS Certified Cloud Practitioner** · [verify on Credly](https://www.credly.com/badges/6e09e126-031d-4065-a6fc-095010bfc0ec)
 - AWS Academy: Cloud Foundations · Cloud Architecting · Serverless · Generative AI
 - Next up: **AWS Solutions Architect – Associate (SAA-C03)**
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by">
+  <img src="footer.svg" width="100%" alt="Thanks for stopping by">
 </p>
